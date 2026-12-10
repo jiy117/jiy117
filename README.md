@@ -63,18 +63,25 @@ March 2018 – February 2022
 ![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=flat-square)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-475569?style=flat-square)
 ![Data Science](https://img.shields.io/badge/Data%20Science-475569?style=flat-square)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square)
+![Explainable AI](https://img.shields.io/badge/Explainable%20AI-6B7280?style=flat-square)
 
 | Category | Skills and Methodologies |
 |---|---|
 | Programming | Python, MATLAB |
 | Data Science | Data Preprocessing, Exploratory Data Analysis, Data Visualization |
-| Machine Learning | Support Vector Regression (SVR), Long Short-Term Memory (LSTM), Ensemble Modeling |
+| Machine Learning | XGBoost (XGB), Random Forest (RF) |
+| Deep Learning | Long Short-Term Memory (LSTM) |
+| Explainable AI (XAI) | SHapley Additive exPlanations (SHAP), Feature Importance Analysis |
+| Dimensionality Reduction | Principal Component Analysis (PCA) |
+| Unsupervised Learning | K-means Clustering, Hierarchical Clustering |
+| Ensemble Modeling | Bayesian Model Averaging (BMA) |
 | Statistical Modeling | Probability Distributions, Copula Modeling, Multivariate Frequency Analysis |
-| Statistical Learning | PLS-SEM, Bayesian Networks, Clustering Analysis |
+| Multivariate Statistical Analysis | Partial Least Squares Structural Equation Modeling (PLS-SEM), Bayesian Networks |
 | Time Series Analysis | Hydrological Time Series Analysis, Forecasting |
-| Numerical Modeling | GR4J Rainfall–Runoff Model, Model Calibration and Validation |
-| Climate Risk Assessment | Scenario-Neutral Approach, SSP Scenarios, Sensitivity Analysis |
-| Decision Analysis | ELECTRE TRI-B, TOPSIS, Non-Compensatory Multi-Criteria Decision Analysis |
+| Numerical Modeling | GR4J Rainfall–Runoff Model, Model Calibration, Validation, Parameter Regionalization |
+| Climate Risk Assessment | Scenario-Neutral Approach, SSP Scenarios, Sensitivity Analysis, Uncertainty Analysis |
+| Decision Science | ELECTRE TRI-B, TOPSIS, Non-Compensatory Multi-Criteria Decision Analysis |
 
 ## Selected Research Projects
 
@@ -98,13 +105,6 @@ March 2018 – February 2022
 - Outranking-based classification
 - ELECTRE TRI-B
 - Risk-informed management prioritization
-
-### Machine Learning-Based Hydropower Forecasting
-
-- Monthly hydropower generation forecasting
-- SVR–LSTM ensemble modeling
-- Time series data preprocessing
-- Predictive model evaluation and error analysis
 
 ### Water Demand Forecasting and Statistical Analysis
 
