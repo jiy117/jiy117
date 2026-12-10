@@ -293,5 +293,3 @@ Co-inventor of three registered Korean patents related to drought scenario devel
 | 2026 | Outstanding Presentation Paper Award (우수발표 논문상) | Korea Water Resources Association |
 | 2025 | Outstanding Student Paper Award (우수학생 논문상) | Korea Water Resources Association |
 | 2023 | Outstanding Presentation Paper Award (우수발표 논문상) | Korea Water Resources Association |
-
-*Research interests: Hydrology, Data Science, Machine Learning, Climate Risk Assessment, and Decision-Making under Uncertainty.*
