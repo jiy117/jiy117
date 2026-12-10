@@ -294,24 +294,6 @@ Co-inventor of three registered Korean patents related to drought scenario devel
 | 2025 | Outstanding Student Paper Award (우수학생 논문상) | Korea Water Resources Association |
 | 2023 | Outstanding Presentation Paper Award (우수발표 논문상) | Korea Water Resources Association |
 
-## Research Experience
-
-Participation in 11 research and development projects, including projects supported by Korean government research funding agencies.
-
-### Selected Research and Development Projects
-
-| Period | Research Project | Funding Agency |
-|---|---|---|
-| 2026 | Development of Low-Flow Impact Monitoring and Prediction Technologies in Response to the Climate Crisis | KEITI |
-| 2025–2027 | Global Research Center for Marine Material Cycling Processes | NRF |
-| 2022–2026 | Development of Scenario-Neutral Drought Vulnerability Assessment Technologies for Multi-Criteria Decision-Making | KEITI |
-| 2022–2027 | BK21 FOUR Sustainable Smart City Education and Research Program | NRF |
-| 2025 | Advanced Maintenance Technologies for Underground Infrastructure in Response to Urban Flooding | KEITI |
-| 2023–2026 | Development of an Integrated Water–Energy–Food Nexus Model for Climate Change and Drought Impact Assessment | NRF |
-| 2022–2023 | Risk-Informed Drought Risk Assessment Considering Water Supply Systems | NRF |
-| 2021–2023 | Machine Learning-Based Environmental Drought Impact Prediction Using HadGEM3-RA Climate Risk Information | NRF |
-| 2022 | Development of Crisis Warning Standardization and Operational Technologies | NDMI |
-
 ## Academic Profiles
 
 - [Google Scholar](https://scholar.google.co.kr/citations?user=R09J-j0AAAAJ)
